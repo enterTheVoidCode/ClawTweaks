@@ -15,6 +15,9 @@
     ]
   },
 
+  "_readme_repo": "githubRepo picks where stable and test builds come from. Only two values are accepted by the helper (a fixed list in code): enterTheVoidCode/ClawTweaks (default) and enterTheVoidCode/CyanNova_Launcher (the old public Center repo, for rehearsing releases). Stable = a release, test = a prerelease or a widget-test-<ver> tag; in CyanNova_Launcher a widget-<ver> tag counts as stable although it is marked prerelease there.",
+  "githubRepo": "enterTheVoidCode/ClawTweaks",
+
   "_readme_channels": "One entry per channel the QAM shows. enabled=false hides the channel everywhere (kill switch, takes effect at the next check, no rebuild). minimumVersion hides older builds of that channel. knownBad hides single versions. experimental only changes the label.",
   "channels": {
     "stable":  { "enabled": true, "experimental": false, "minimumVersion": "1.0.8.0", "knownBad": [] },
