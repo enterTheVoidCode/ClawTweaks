@@ -1,0 +1,29 @@
+{
+  "_readme": "Update policy for ClawTweaks updating ITSELF from the QAM (private repo: Doku/PLAN_2026-12-17_SelfUpdate_Ohne_Center_Und_GameBar_Optional.md). Read by the ClawTweaks HELPER only. CyanNova (the Store library) never reads it; it asks the helper. The builds are NOT listed here: the helper finds them itself, stable and test in the GitHub releases of THIS repo (stable = release, test = prerelease, each with the asset XboxGamingBarPackage_<ver>_x64.msix next to the setup), nightlies as XboxGamingBarPackage_<ver>_x64.msix in the Drive folder. This file only decides what may be offered. Live only once pushed to PUBLIC master.",
+
+  "_readme_failclosed": "FAILS CLOSED, unlike setup-manifest.json. No file, a file that does not parse, or a schemaVersion the helper does not know means NO update is offered. This file carries the kill switch and the signer pin; an update path that keeps running without them is the dangerous one. Offline there is nothing to download anyway.",
+
+  "schemaVersion": 1,
+  "updatedUtc": "2026-12-17",
+
+  "_readme_package": "The downloaded MSIX is opened only when its AppxManifest identity matches this name and publisher AND its signature comes from one of these certificate thumbprints. The hash from the source (GitHub asset digest, Drive sha256Checksum) proves the download is intact; the signer proves it is ours. Add a new thumbprint here BEFORE the first build signed with a rotated key, and keep the old one until no supported build carries it.",
+  "package": {
+    "name": "MSIClaw.ClawTweaks",
+    "publisher": "CN=ClawTweaks Dev, O=MSIClaw",
+    "signerThumbprints": [
+      "E060FE39FFB11AC4EE3B34E50503C68D6D4BB47B"
+    ]
+  },
+
+  "_readme_channels": "One entry per channel the QAM shows. enabled=false hides the channel everywhere (kill switch, takes effect at the next check, no rebuild). minimumVersion hides older builds of that channel. knownBad hides single versions. experimental only changes the label.",
+  "channels": {
+    "stable":  { "enabled": true, "experimental": false, "minimumVersion": "1.0.8.0", "knownBad": [] },
+    "test":    { "enabled": true, "experimental": false, "minimumVersion": "1.0.8.0", "knownBad": [] },
+    "nightly": { "enabled": true, "experimental": true,  "minimumVersion": "1.0.8.0", "knownBad": [] }
+  },
+
+  "_readme_setup": "An MSIX cannot install drivers, swap the certificate or run the Center M steps. setupBarriers lists versions that need the full ClawTweaks Setup to be crossed: updating from below a barrier to it or above shows setupMessage and a link to setupPage instead of an Install button. Add a barrier only for releases that really need the setup.",
+  "setupBarriers": [],
+  "setupPage": "https://github.com/enterTheVoidCode/ClawTweaks/releases",
+  "setupMessage": "This update needs the ClawTweaks Setup."
+}
