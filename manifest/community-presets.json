@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:37:16Z",
+  "generatedAt": "2026-12-18T13:25:34Z",
   "presets": [
     {
       "schemaVersion": "1",
@@ -4223,6 +4223,44 @@
       "threadId": "1582352178125869107",
       "url": "https://discord.com/channels/1513953677390512329/1582352178125869107",
       "code": "CTW-DYP3WS86-V"
+    },
+    {
+      "schemaVersion": "2",
+      "presetId": "BQG2X4K0149KY70X4MRNSNM46G",
+      "createdAt": "2026-12-17T16:31:40Z",
+      "nonce": "SE70G6",
+      "authorId": "1DMBVVK81YDSFRRR",
+      "author": "ff14-tw",
+      "device": "ex",
+      "gameStore": "local",
+      "gameId": "36fea676cb164f83ba400eb14a779b99",
+      "gameTitle": "FINAL FANTASY XIV 繁體中文版",
+      "fpsNative": "120",
+      "tdpW": "35",
+      "powerState": "plugged",
+      "resolution": "1920x1200",
+      "graphicsPreset": "ultra",
+      "upscaler": "xess",
+      "upscalerPreset": "balanced",
+      "upscalerSource": "optiscaler-opticlick",
+      "frameGen": "on",
+      "frameGenFactor": "2",
+      "pl2W": "-",
+      "cpuBoostMode": "0",
+      "osPowerMode": "balanced",
+      "fpsLimit": "-",
+      "fanCurve": "-",
+      "texture": "-",
+      "shadows": "-",
+      "aniso": "-",
+      "lighting": "-",
+      "viewDistance": "-",
+      "characters": "-",
+      "fpsCapMode": "-",
+      "seenMessageCount": 0,
+      "threadId": "1583159784738394215",
+      "url": "https://discord.com/channels/1513953677390512329/1583159784738394215",
+      "code": "CTW-BMEAFGJR-E"
     }
   ]
 }
