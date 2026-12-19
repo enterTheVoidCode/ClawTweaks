@@ -4,7 +4,7 @@
   "_readme_failclosed": "FAILS CLOSED, unlike setup-manifest.json. No file, a file that does not parse, or a schemaVersion the helper does not know means NO update is offered. This file carries the kill switch and the signer pin; an update path that keeps running without them is the dangerous one. Offline there is nothing to download anyway.",
 
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-17",
+  "updatedUtc": "2026-12-19",
 
   "_readme_package": "The downloaded MSIX is opened only when its AppxManifest identity matches this name and publisher AND its signature comes from one of these certificate thumbprints. The hash from the source (GitHub asset digest, Drive sha256Checksum) proves the download is intact; the signer proves it is ours. Add a new thumbprint here BEFORE the first build signed with a rotated key, and keep the old one until no supported build carries it.",
   "package": {
@@ -16,7 +16,7 @@
   },
 
   "_readme_repo": "githubRepo picks where stable and test builds come from. Only two values are accepted by the helper (a fixed list in code): enterTheVoidCode/ClawTweaks (default) and enterTheVoidCode/CyanNova_Launcher (the old public Center repo, for rehearsing releases). Stable = a release, test = a prerelease or a widget-test-<ver> tag; in CyanNova_Launcher a widget-<ver> tag counts as stable although it is marked prerelease there.",
-  "githubRepo": "enterTheVoidCode/ClawTweaks",
+  "githubRepo": "enterTheVoidCode/CyanNova_Launcher",
 
   "_readme_channels": "One entry per channel the QAM shows. enabled=false hides the channel everywhere (kill switch, takes effect at the next check, no rebuild). minimumVersion hides older builds of that channel. knownBad hides single versions. experimental only changes the label.",
   "channels": {
